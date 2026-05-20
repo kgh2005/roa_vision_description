@@ -119,6 +119,14 @@
   </visual>
 </link>
 
+<link name="zedm_left_camera_optical_frame"/>
+
+<joint name="zedm_left_camera_optical_joint" type="fixed">
+  <parent link="zedm_left_camera"/>
+  <child link="zedm_left_camera_optical_frame"/>
+  <origin xyz="0 0 0" rpy="-1.57079632679 0 -1.57079632679"/>
+</joint>
+
 <joint name="torso_yaw" type="revolute">
   <origin xyz="0.0 0.0 0.075212" rpy="0 0 0"/>
   <parent link="base_link"/>
